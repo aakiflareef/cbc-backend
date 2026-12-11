@@ -1,0 +1,12 @@
+bin/
+obj/
+publish_apk/
+signing/
+*.user
+*.suo
+*.keystore
+*.jks
+*.db
+*.db3
+.vs/
+EOD_Uploads/
